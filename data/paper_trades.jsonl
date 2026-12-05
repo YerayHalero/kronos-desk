@@ -16,3 +16,4 @@
 {"t": "2026-11-30T07:58Z", "libro": "diario", "op": "venta", "activo": "ETH", "usd": 91.18, "precio": 1664.83, "motivo": "la señal ya no se cumple"}
 {"t": "2026-12-03T11:20Z", "libro": "diario", "op": "compra", "activo": "BNB", "usd": 90.89, "precio": 514.26, "motivo": "señal Kronos +2.0%, 5/5 trayectorias"}
 {"t": "2026-12-04T07:48Z", "libro": "diario", "op": "venta", "activo": "BNB", "usd": 89.25, "precio": 505.52, "motivo": "la señal ya no se cumple"}
+{"t": "2026-12-05T07:29Z", "libro": "diario", "op": "compra", "activo": "ETH", "usd": 90.02, "precio": 1411.51, "motivo": "señal Kronos +1.3%, 4/5 trayectorias"}
