@@ -3,11 +3,17 @@
   "BTC": [
    "move:up"
   ],
-  "ETH": [],
-  "SOL": [],
-  "BNB": [
-   "move:down"
+  "ETH": [
+   "move:up"
   ],
-  "ADA": []
+  "SOL": [
+   "move:up"
+  ],
+  "BNB": [
+   "move:up"
+  ],
+  "ADA": [
+   "move:up"
+  ]
  }
 }
