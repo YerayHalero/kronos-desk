@@ -20,3 +20,4 @@
 {"t": "2026-12-05T17:04Z", "libro": "diario", "op": "venta", "activo": "ETH", "usd": 83.81, "precio": 1315.42, "motivo": "stop-loss -3.0%"}
 {"t": "2026-12-08T16:34Z", "libro": "diario", "op": "compra", "activo": "SOL", "usd": 86.88, "precio": 59.02, "motivo": "señal Kronos +1.6%, 5/5 trayectorias"}
 {"t": "2026-12-09T16:25Z", "libro": "diario", "op": "venta", "activo": "SOL", "usd": 91.71, "precio": 62.37, "motivo": "la señal ya no se cumple"}
+{"t": "2026-12-10T23:59Z", "libro": "diario", "op": "compra", "activo": "BTC", "usd": 89.25, "precio": 46898.97, "motivo": "señal Kronos +1.6%, 5/5 trayectorias"}
