@@ -1,10 +1,10 @@
 {
  "active": {
   "BTC": [],
-  "ETH": [
+  "ETH": [],
+  "SOL": [
    "move:down"
   ],
-  "SOL": [],
   "BNB": [],
   "ADA": []
  }
