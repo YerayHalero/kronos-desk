@@ -424,11 +424,11 @@
 {"symbol": "SOL", "base_time": "2026-12-17T18:00:00Z", "base_close": 57.93, "pred_close": 57.83586196899414, "p_up": 0.4, "actual_close": 57.93, "made_at": "2026-12-17T19:41:43Z"}
 {"symbol": "BNB", "base_time": "2026-12-17T18:00:00Z", "base_close": 444.8, "pred_close": 439.8894409179687, "p_up": 0.2, "actual_close": 444.0, "made_at": "2026-12-17T19:42:05Z"}
 {"symbol": "ADA", "base_time": "2026-12-17T18:00:00Z", "base_close": 0.13, "pred_close": 0.12921174764633178, "p_up": 0.4, "actual_close": 0.1303, "made_at": "2026-12-17T19:42:27Z"}
-{"symbol": "BTC", "base_time": "2026-12-17T22:00:00Z", "base_close": 45737.48, "pred_close": 45544.05078125, "p_up": 0.0, "actual_close": null, "made_at": "2026-12-17T23:32:42Z"}
-{"symbol": "ETH", "base_time": "2026-12-17T22:00:00Z", "base_close": 1474.13, "pred_close": 1453.2716796875, "p_up": 0.2, "actual_close": null, "made_at": "2026-12-17T23:33:04Z"}
-{"symbol": "SOL", "base_time": "2026-12-17T22:00:00Z", "base_close": 57.41, "pred_close": 55.144842529296874, "p_up": 0.0, "actual_close": null, "made_at": "2026-12-17T23:33:26Z"}
-{"symbol": "BNB", "base_time": "2026-12-17T22:00:00Z", "base_close": 443.0, "pred_close": 442.7791442871094, "p_up": 0.4, "actual_close": null, "made_at": "2026-12-17T23:33:47Z"}
-{"symbol": "ADA", "base_time": "2026-12-17T22:00:00Z", "base_close": 0.1289, "pred_close": 0.13038065731525422, "p_up": 0.8, "actual_close": null, "made_at": "2026-12-17T23:34:09Z"}
+{"symbol": "BTC", "base_time": "2026-12-17T22:00:00Z", "base_close": 45737.48, "pred_close": 45544.05078125, "p_up": 0.0, "actual_close": 45722.34, "made_at": "2026-12-17T23:32:42Z"}
+{"symbol": "ETH", "base_time": "2026-12-17T22:00:00Z", "base_close": 1474.13, "pred_close": 1453.2716796875, "p_up": 0.2, "actual_close": 1519.89, "made_at": "2026-12-17T23:33:04Z"}
+{"symbol": "SOL", "base_time": "2026-12-17T22:00:00Z", "base_close": 57.41, "pred_close": 55.144842529296874, "p_up": 0.0, "actual_close": 57.77, "made_at": "2026-12-17T23:33:26Z"}
+{"symbol": "BNB", "base_time": "2026-12-17T22:00:00Z", "base_close": 443.0, "pred_close": 442.7791442871094, "p_up": 0.4, "actual_close": 443.0, "made_at": "2026-12-17T23:33:47Z"}
+{"symbol": "ADA", "base_time": "2026-12-17T22:00:00Z", "base_close": 0.1289, "pred_close": 0.13038065731525422, "p_up": 0.8, "actual_close": 0.1307, "made_at": "2026-12-17T23:34:09Z"}
 {"symbol": "BTC", "base_time": "2026-12-18T04:00:00Z", "base_close": 44643.15, "pred_close": 44435.8953125, "p_up": 0.2, "actual_close": null, "made_at": "2026-12-18T05:04:19Z"}
 {"symbol": "ETH", "base_time": "2026-12-18T04:00:00Z", "base_close": 1427.31, "pred_close": 1410.8749755859376, "p_up": 0.4, "actual_close": null, "made_at": "2026-12-18T05:04:43Z"}
 {"symbol": "SOL", "base_time": "2026-12-18T04:00:00Z", "base_close": 55.53, "pred_close": 56.1553466796875, "p_up": 0.8, "actual_close": null, "made_at": "2026-12-18T05:05:08Z"}
@@ -449,3 +449,8 @@
 {"symbol": "SOL", "base_time": "2026-12-18T20:00:00Z", "base_close": 57.33, "pred_close": 55.49213790893555, "p_up": 0.0, "actual_close": null, "made_at": "2026-12-18T21:53:06Z"}
 {"symbol": "BNB", "base_time": "2026-12-18T20:00:00Z", "base_close": 443.4, "pred_close": 443.1792724609375, "p_up": 0.4, "actual_close": null, "made_at": "2026-12-18T21:53:31Z"}
 {"symbol": "ADA", "base_time": "2026-12-18T20:00:00Z", "base_close": 0.1302, "pred_close": 0.1320885956287384, "p_up": 0.6, "actual_close": null, "made_at": "2026-12-18T21:53:56Z"}
+{"symbol": "BTC", "base_time": "2026-12-19T00:00:00Z", "base_close": 46255.51, "pred_close": 45150.7015625, "p_up": 0.0, "actual_close": null, "made_at": "2026-12-19T01:11:25Z"}
+{"symbol": "ETH", "base_time": "2026-12-19T00:00:00Z", "base_close": 1543.1, "pred_close": 1521.84404296875, "p_up": 0.0, "actual_close": null, "made_at": "2026-12-19T01:11:40Z"}
+{"symbol": "SOL", "base_time": "2026-12-19T00:00:00Z", "base_close": 59.05, "pred_close": 56.69372024536133, "p_up": 0.0, "actual_close": null, "made_at": "2026-12-19T01:11:55Z"}
+{"symbol": "BNB", "base_time": "2026-12-19T00:00:00Z", "base_close": 447.6, "pred_close": 444.6894897460937, "p_up": 0.4, "actual_close": null, "made_at": "2026-12-19T01:12:10Z"}
+{"symbol": "ADA", "base_time": "2026-12-19T00:00:00Z", "base_close": 0.1328, "pred_close": 0.132313534617424, "p_up": 0.4, "actual_close": null, "made_at": "2026-12-19T01:12:25Z"}
