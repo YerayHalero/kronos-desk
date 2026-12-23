@@ -6,7 +6,9 @@
   "ETH": [
    "move:up"
   ],
-  "SOL": [],
+  "SOL": [
+   "move:up"
+  ],
   "BNB": [],
   "ADA": [
    "move:up"
