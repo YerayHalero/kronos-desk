@@ -3,7 +3,9 @@
   "BTC": [
    "move:up"
   ],
-  "ETH": [],
+  "ETH": [
+   "move:down"
+  ],
   "SOL": [
    "move:up"
   ],
