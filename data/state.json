@@ -6,12 +6,14 @@
   "ETH": [
    "move:down"
   ],
-  "SOL": [],
+  "SOL": [
+   "move:down"
+  ],
   "BNB": [
-   "move:up"
+   "move:down"
   ],
   "ADA": [
-   "move:up"
+   "move:down"
   ]
  }
 }
