@@ -8,6 +8,8 @@
   "BNB": [
    "move:down"
   ],
-  "ADA": []
+  "ADA": [
+   "move:up"
+  ]
  }
 }
