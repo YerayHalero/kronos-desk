@@ -1,6 +1,8 @@
 {
  "active": {
-  "BTC": [],
+  "BTC": [
+   "move:up"
+  ],
   "ETH": [
    "move:down"
   ],
@@ -8,6 +10,8 @@
    "move:up"
   ],
   "BNB": [],
-  "ADA": []
+  "ADA": [
+   "move:up"
+  ]
  }
 }
