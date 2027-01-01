@@ -12,6 +12,8 @@
   "BNB": [
    "move:down"
   ],
-  "ADA": []
+  "ADA": [
+   "move:down"
+  ]
  }
 }
